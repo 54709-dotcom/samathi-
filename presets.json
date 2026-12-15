@@ -1,0 +1,10 @@
+{
+ "อ่านหนังสือ": {"mix": {"pink": 40, "binaural": 25}, "beat": 10},
+ "ทำงาน": {"mix": {"brown": 40, "binaural": 25}, "beat": 18},
+ "พักผ่อน": {"mix": {"brown": 45, "pink": 15}, "beat": 10},
+ "Beta โฟกัส": {"mix": {"binaural": 35}, "beat": 18},
+ "Alpha ผ่อนคลาย": {"mix": {"binaural": 35}, "beat": 10},
+ "Theta สงบใจ": {"mix": {"binaural": 35}, "beat": 6},
+ "Delta ก่อนนอน": {"mix": {"binaural": 35}, "beat": 2.5},
+ "Gamma ตื่นตัว": {"mix": {"binaural": 30}, "beat": 40}
+}

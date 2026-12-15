@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>เสียงสำหรับช่วงเวลาโฟกัส</h1>
+  <p>เลือกเสียง ผสมในแบบของคุณ แล้วเริ่มทีละรอบ</p>
+  <button id="play" class="big">▶ เริ่มฟังเลย</button>
+  <canvas id="wave" width="900" height="120" aria-label="ภาพคลื่นเสียง"></canvas>
+</header>
+<section>
+  <h2>ชุดเสียงสำเร็จรูป</h2>
+  <div id="presets" class="chips"></div>
+  <div id="favs" class="chips"></div>
+</section>
+<section>
+  <h2>ผสมเสียง</h2>
+  <div id="mixer"></div>
+  <label class="row"><span>ความดังรวม</span><input id="master" type="range" max="100" value="60"></label>
+  <div class="save"><input id="favName" placeholder="ตั้งชื่อเสียงโปรด" aria-label="ชื่อเสียงโปรด"><button id="save">บันทึก</button></div>
+</section>
+<div class="two">
+  <section>
+    <h2>โพโมโดโร</h2>
+    <p id="phase">โฟกัส</p><output id="pomo">25:00</output>
+    <button id="pomoStart">เริ่มจับเวลา</button> <button id="pomoReset">รีเซ็ต</button>
+  </section>
+  <section>
+    <h2>ปิดเสียงอัตโนมัติ</h2>
+    <div class="chips"><button data-min="15">15 นาที</button><button data-min="30">30 นาที</button><button data-min="60">60 นาที</button><button data-min="0">ยกเลิก</button></div>
+    <output id="sleep">ปิดอยู่</output>
+  </section>
+</div>
+<small>ผลของบินอรัลบีตส์ต่อสมาธิยังไม่มีข้อสรุปชัดเจน และแต่ละคนอาจรู้สึกต่างกัน</small>
+<script src="player.js"></script>
+</body>
+</html>
